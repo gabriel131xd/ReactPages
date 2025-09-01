@@ -1,5 +1,11 @@
 # ReactPages – Technical Interview Project
 
+[![React](https://img.shields.io/badge/React-18-blue?logo=react)](https://react.dev/)
+[![Vite](https://img.shields.io/badge/Vite-5-purple?logo=vite)](https://vitejs.dev/)
+[![Jest](https://img.shields.io/badge/Tests-Jest-green?logo=jest)](https://jestjs.io/)
+[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![GitHub repo size](https://img.shields.io/github/repo-size/gabriel131xd/ReactPages?color=success)](https://github.com/gabriel131xd/ReactPages)
+
 A simple **React application** built with **Vite** for a technical interview task.  
 It demonstrates user authentication, protected routes, data fetching, search filtering, responsive UI, and automated tests.
 
